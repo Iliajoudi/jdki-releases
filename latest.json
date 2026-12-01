@@ -1,0 +1,12 @@
+{
+  "app": "Joudaki Android",
+  "package_id": "ir.jdki.store",
+  "version": "1.0.0",
+  "version_code": 1,
+  "release_tag": "v1.0.0",
+  "status": "pending_upload",
+  "apk_file": "joudaki-android-v1.0.0.apk",
+  "download_url": null,
+  "release_url": null,
+  "website": "https://jdki.ir"
+}
